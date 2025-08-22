@@ -1,0 +1,17 @@
+.drop_box {
+    padding: 15px;
+    border-radius: 10px;
+    bottom: gray;
+    border: 1px solid rgb(241, 233, 233);
+    margin-right: 5px;
+    color: rgb(87, 83, 83);
+    font-size: 18px;
+    width: 82%;
+    height: 40px;
+    opacity: 1;
+    transition: all 0.2 ease-in-out;
+}
+
+.hide_box{
+    opacity: 0;
+}

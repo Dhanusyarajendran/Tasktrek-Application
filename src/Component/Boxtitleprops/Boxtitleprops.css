@@ -1,0 +1,12 @@
+
+.main_section{
+  display: flex;
+  justify-content: space-evenly;
+  padding: 20px 20px;
+}
+
+.task_column {
+  width: 33.33%;
+  margin: 20px;
+  padding: 4px;
+} 
